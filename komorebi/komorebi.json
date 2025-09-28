@@ -1,0 +1,95 @@
+{
+  "$schema": "https://raw.githubusercontent.com/LGUG2Z/komorebi/v0.1.37/schema.json",
+  "app_specific_configuration_path": "$Env:KOMOREBI_CONFIG_HOME/applications.json",
+  "window_hiding_behaviour": "Cloak",
+  "cross_monitor_move_behaviour": "Insert",
+  "default_workspace_padding": 5,
+  "default_container_padding": 5,
+  "border": true,
+  "border_width": 5,
+  "border_offset": -1,
+  "border_colours": {
+    "single": "#FAFA00",
+    "stack": "#FF5F00",
+    "monocle": "#AF005F",
+    "unfocused": "#5F5A60"
+  },
+  "theme": {
+    "palette": "Base16",
+    "name": "AtelierDune",
+    "unfocused_border": "Base03",
+    "bar_accent": "Base0D"
+  },
+  
+
+  "_comment": "So this are my custom configs",
+  "transparency": true,
+  "transparency_alpha": 245,
+ 
+  "mouse_follows_focus": true,
+  "animation": {
+    "enabled": false,
+    "duration": 300,
+    "fps": 120,
+    "style": {
+      "movement": "EaseOutBack",
+      "transparency": "Linear"
+    }
+  },
+
+  "bar": {
+    "position": "Top",
+    "height": 30,
+    "font": "CaskaydiaCove Nerd Font Mono",
+    "font_size": 12,
+    "padding": 5,
+    "module_padding": 10,
+    "modules": [
+      "Workspaces",
+      "WindowTitle",
+      "Clock"
+    ]
+  },
+
+  "monitors": [
+    {
+      "workspaces": [
+        {
+          "name": "I",
+          "layout": "BSP"
+        },
+        {
+          "name": "II",
+          "layout": "BSP"
+        },
+        {
+          "name": "III",
+          "layout": "BSP"
+        },
+        {
+          "name": "IV",
+          "layout": "BSP"
+        },
+        {
+          "name": "V",
+          "layout": "BSP"
+        },
+        {
+          "name": "VI",
+          "layout": "BSP"
+        },
+        {
+          "name": "VII",
+          "layout": "BSP"
+        }
+      ]
+    }
+  ],
+  "manage_rules": [
+    {
+      "kind": "Exe",
+      "id": "Komorebi.Bar.exe",
+      "manage": false
+    }
+  ]
+}
